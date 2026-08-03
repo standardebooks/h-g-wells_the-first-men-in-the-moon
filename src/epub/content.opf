@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/h-g-wells/the-first-men-in-the-moon</dc:identifier>
 		<dc:date>2025-04-28T18:16:24Z</dc:date>
@@ -52,12 +52,12 @@
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008107821</meta>
 		<meta property="schema:genre">Science Fiction</meta>
-		<dc:description id="description">Two British men become the first humans to reach the Moon.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>Two British men become the first humans to reach the Moon.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;Mr. Bedford, an aspiring playwright, moves to the British countryside in hope of writing a successful play that will cure his financial troubles. There, he becomes acquainted with Mr. Cavor, an eccentric and reclusive scientist, who hopes to create an anti-gravitational material.&lt;/p&gt;
 			&lt;p&gt;After the two men accidentally create the material, they decide to use it to land on the Moon—Cavor motivated by expanding the realms of knowledge, and Bedford by the prospective mining of lunar minerals. There they meet an intelligent civilization of arthropoids whom they name the “Selenites.”&lt;/p&gt;
 			&lt;p&gt;First serialized between November 1900 and June 1901, the novel was published in a single volume the same year. By contrasting Selenite society with the society of Victorian England, &lt;a href="https://standardebooks.org/ebooks/h-g-wells"&gt;Wells&lt;/a&gt; criticizes Victorian mores and professes eugenic and socialist ideas.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/52501</dc:source>
 		<dc:source>https://archive.org/details/firstmeninmoon00well_0</dc:source>
