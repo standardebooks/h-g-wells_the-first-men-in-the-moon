@@ -52,7 +52,7 @@
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008107821</meta>
 		<meta property="schema:genre">Science Fiction</meta>
-		<dc:abstract>Two British men become the first humans to reach the Moon.</dc:abstract>
+		<meta property="schema:abstract">Two British men become the first humans to reach the Moon.</meta>
 		<dc:description>
 			&lt;p&gt;Mr. Bedford, an aspiring playwright, moves to the British countryside in hope of writing a successful play that will cure his financial troubles. There, he becomes acquainted with Mr. Cavor, an eccentric and reclusive scientist, who hopes to create an anti-gravitational material.&lt;/p&gt;
 			&lt;p&gt;After the two men accidentally create the material, they decide to use it to land on the Moon—Cavor motivated by expanding the realms of knowledge, and Bedford by the prospective mining of lunar minerals. There they meet an intelligent civilization of arthropoids whom they name the “Selenites.”&lt;/p&gt;
