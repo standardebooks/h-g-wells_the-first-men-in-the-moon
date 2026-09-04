@@ -32,11 +32,11 @@
 		<meta property="file-as" refines="#title">First Men in the Moon, The</meta>
 		<dc:subject id="subject-1">Science fiction</dc:subject>
 		<dc:subject id="subject-2">Satire</dc:subject>
-		<dc:subject id="subject-3">Utopias -- Fiction</dc:subject>
-		<dc:subject id="subject-4">Imperialism -- Fiction</dc:subject>
+		<dc:subject id="subject-3">Utopias--Fiction</dc:subject>
+		<dc:subject id="subject-4">Imperialism--Fiction</dc:subject>
 		<dc:subject id="subject-5">Utopian fiction</dc:subject>
-		<dc:subject id="subject-6">Space flight to the moon -- Fiction</dc:subject>
-		<dc:subject id="subject-7">Moon -- Fiction</dc:subject>
+		<dc:subject id="subject-6">Space flight to the moon--Fiction</dc:subject>
+		<dc:subject id="subject-7">Moon--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85118629</meta>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
